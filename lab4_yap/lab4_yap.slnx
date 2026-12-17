@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab4_yap/lab4_yap.vcxproj" Id="913b9b00-3498-4d7d-b79c-e82342135245" />
+</Solution>

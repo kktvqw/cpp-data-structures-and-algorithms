@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab1_YAP/lab1_YAP.vcxproj" Id="8d5c4c56-0738-4a30-a030-e3c97ce0d3ad" />
+</Solution>
